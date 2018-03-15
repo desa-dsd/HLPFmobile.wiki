@@ -18,3 +18,6 @@ It also provides contact information of the project leads to whom you can ask qu
 ## Other requirements
 -	The app should work in iOS and in Android
 -	It should be able to connect to an existing MySQL database for the events, news and information, either directly or by having someone of the team helping to create an API.
+
+## Example apps
+-	In the end it could be as simple as this: https://play.google.com/store/apps/details?id=com.unw.eventmanager&hl=en 
